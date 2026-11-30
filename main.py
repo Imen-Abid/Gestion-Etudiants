@@ -16,3 +16,6 @@ if __name__ == "__main__":
     # Commit 1 : ajout
     gestion_etudiants.ajouter_etudiant(e1)
     gestion_etudiants.ajouter_etudiant(e2)
+
+    # Commit 2 : suppression
+    gestion_etudiants.supprimer_etudiant(2)

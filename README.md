@@ -1,6 +1,6 @@
 # Gestion-Etudiants
 
-Application de gestion des étudiants et de leurs notes réalisée dans le cadre du TP DevOps (Git & GitLab & Github).
+Application de gestion des étudiants et de leurs notes réalisée dans le cadre DevOps (Git & GitLab & Github).
 
 ## Structure du projet
 - `etudiant.py` : Définition de la classe `Etudiant`.

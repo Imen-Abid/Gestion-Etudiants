@@ -19,3 +19,9 @@ if __name__ == "__main__":
 
     # Commit 2 : suppression
     gestion_etudiants.supprimer_etudiant(2)
+
+    # Commit 3 : affichage
+    gestion_etudiants.afficher_etudiants()
+
+    note1 = Note("DevOps", 16.5)
+    print(note1)

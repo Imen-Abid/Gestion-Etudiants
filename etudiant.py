@@ -22,3 +22,11 @@ class GestionEtudiants:
             if e.id_etudiant == id_etudiant:
                 return self.etudiants.pop(i)
         raise KeyError(f"Aucun étudiant trouvé avec l'ID {id_etudiant}.")
+
+    def afficher_etudiants(self):
+        if not self.etudiants:
+            print("Aucun étudiant enregistré.")
+            return
+        print("=== Liste des étudiants ===")
+        for etudiant in self.etudiants:
+            print(etudiant)

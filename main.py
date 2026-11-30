@@ -20,3 +20,7 @@ if __name__ == "__main__":
 
     # Commit 2 : affichage des notes
     gestion_notes.afficher_notes(id_etudiant=1)
+
+    # Commit 3 : calcul de la moyenne
+    moyenne = gestion_notes.calculer_moyenne(id_etudiant=1)
+    print(f"Moyenne : {moyenne:.2f}/20")

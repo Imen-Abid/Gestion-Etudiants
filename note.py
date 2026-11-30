@@ -30,3 +30,13 @@ class GestionNotes:
         print("=== Liste des notes ===")
         for note in filtrees:
             print(note)
+
+    def calculer_moyenne(self, id_etudiant=None):
+        filtrees = (
+            [n for n in self.notes if n.id_etudiant == id_etudiant]
+            if id_etudiant is not None
+            else self.notes
+        )
+        if not filtrees:
+            return 0.0
+        return sum(n.valeur for n in filtrees) / len(filtrees)

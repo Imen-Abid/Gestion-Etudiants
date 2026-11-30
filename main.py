@@ -1,5 +1,5 @@
 from etudiant import Etudiant
-from note import Note
+from note import Note, GestionNotes
 
 
 def afficher_message():
@@ -10,7 +10,11 @@ if __name__ == "__main__":
     afficher_message()
 
     etudiant1 = Etudiant(1, "Ben Ali", "Sami")
-    note1 = Note("DevOps", 16.5)
-
     print(etudiant1)
-    print(note1)
+
+    gestion_notes = GestionNotes()
+
+    # Commit 1 : ajout des notes
+    gestion_notes.ajouter_note(Note("DevOps", 16.5, id_etudiant=1))
+    gestion_notes.ajouter_note(Note("Réseaux", 14.0, id_etudiant=1))
+

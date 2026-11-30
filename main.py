@@ -18,3 +18,5 @@ if __name__ == "__main__":
     gestion_notes.ajouter_note(Note("DevOps", 16.5, id_etudiant=1))
     gestion_notes.ajouter_note(Note("Réseaux", 14.0, id_etudiant=1))
 
+    # Commit 2 : affichage des notes
+    gestion_notes.afficher_notes(id_etudiant=1)

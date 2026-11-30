@@ -17,3 +17,16 @@ class GestionNotes:
 
     def ajouter_note(self, note):
         self.notes.append(note)
+
+    def afficher_notes(self, id_etudiant=None):
+        filtrees = (
+            [n for n in self.notes if n.id_etudiant == id_etudiant]
+            if id_etudiant is not None
+            else self.notes
+        )
+        if not filtrees:
+            print("Aucune note enregistrée.")
+            return
+        print("=== Liste des notes ===")
+        for note in filtrees:
+            print(note)

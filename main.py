@@ -1,4 +1,4 @@
-from etudiant import Etudiant
+from etudiant import Etudiant, GestionEtudiants
 from note import Note
 
 
@@ -9,8 +9,10 @@ def afficher_message():
 if __name__ == "__main__":
     afficher_message()
 
-    etudiant1 = Etudiant(1, "Ben Ali", "Sami")
-    note1 = Note("DevOps", 16.5)
+    gestion_etudiants = GestionEtudiants()
+    e1 = Etudiant(1, "Ben Ali", "Sami")
+    e2 = Etudiant(2, "Trabelsi", "Amira")
 
-    print(etudiant1)
-    print(note1)
+    # Commit 1 : ajout
+    gestion_etudiants.ajouter_etudiant(e1)
+    gestion_etudiants.ajouter_etudiant(e2)

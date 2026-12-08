@@ -5,7 +5,7 @@ class Etudiant:
         self.prenom = prenom
 
     def __str__(self):
-        return f"Étudiant [{self.id_etudiant}] : {self.prenom} {self.nom}"
+        return f"Bonjour ! Étudiant [{self.id_etudiant}] : {self.prenom} {self.nom}"
 
 
 class GestionEtudiants:
@@ -30,3 +30,4 @@ class GestionEtudiants:
         print("=== Liste des étudiants ===")
         for etudiant in self.etudiants:
             print(etudiant)
+# test modification

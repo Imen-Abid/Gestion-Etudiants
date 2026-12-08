@@ -10,3 +10,6 @@ Application de gestion des étudiants et leurs notes réalisée dans le cadre du
 ## Exécution
 ```bash
 python main.py
+
+
+LastModified: 08/12/2026
